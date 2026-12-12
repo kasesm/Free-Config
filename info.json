@@ -1,9 +1,9 @@
 {
-    "all": 1062,
-    "vless": 735,
-    "vmess": 82,
-    "trojan": 52,
-    "ss": 193,
+    "all": 2824,
+    "vless": 1968,
+    "vmess": 352,
+    "trojan": 61,
+    "ss": 443,
     "hv_count": 26,
-    "last_update": "2026-12-11 11:15"
+    "last_update": "2026-12-12 04:40"
 }
